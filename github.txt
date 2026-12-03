@@ -1,0 +1,5 @@
+//git init -b master
+// git add .
+// git commit -m "Initial commit"
+//git remote add origin https://github.com/shubhamp369/DSA-Arrays.git
+//git push -u origin master
